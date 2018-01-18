@@ -56,8 +56,7 @@ This returns a key-value pairs (or more) that holds the info needed.
 >   }
 > 
 
-**Note** the first code **_[TX_HASH] (letters and numbers)_**
- and the second code **_[OUTPUT_INDEX] (0 or 1)_**
+**Note** the first code **_[TX_HASH] (letters and numbers)_** and the second code **_[OUTPUT_INDEX] (0 or 1)_**
 
 **- Method 2** 
 
@@ -69,6 +68,8 @@ Sins it is a new address and only one transaction should be sent to it you can s
 
 By clicking on the transaction id you can see the **_outputs [OUTPUT_INDEX] (0 or 1)_**.
 Assuming that the transaction has a remainder you will see two Recipients, one is the collateral the other is the change; if the collateral is above the change or there is no change your vin is **0** else it is **1**.
+
+**Note** the first code **_[TX_HASH] (letters and numbers)_** and the second code **_[OUTPUT_INDEX] (0 or 1)_**
 
 ***
 

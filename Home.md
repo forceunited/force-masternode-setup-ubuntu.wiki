@@ -1,6 +1,7 @@
 # HOW TO SET UP A FORCE SUPERNODE (MASTERNODE)
 
 # Required
+
 * **500,000 FORCE** as collateral for the Masternode.
 * **A remote computer** to run the Masternode, this is usually a **VPS**.
 * **A secure computer** to run the cold wallet that holds collateral.
@@ -263,7 +264,7 @@ Leave the cold wallet open for a while so it can send the command out to other n
 shortly after you should see rewards coming in. (How long till the first reward depends on
 network state).
 
-### ENJOY YOUR FORCE SUPERNODE! -------------------------------------------
+### ENJOY YOUR FORCE SUPERNODE! -----------------------------------------------
 
 ***
 
@@ -335,6 +336,7 @@ command again from the _Supernodes > My Master Nodes_ window.
 
 - _**How to setup and connect a Vps (Vultr)**_: https://www.vultr.com/docs/connecting-to-yourserver-with-ssh-via-putty-on-windows
 
+-----------------------------------------------------
 
 - **FORCE Website**: https://forcecoin.io/
 

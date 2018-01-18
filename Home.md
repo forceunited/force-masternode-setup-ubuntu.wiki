@@ -1,4 +1,5 @@
-# HOW TO
+# HOW TO SET UP A FORCE SUPERNODE (MASTERNODE)
+
 # Required
 * **500,000 FORCE** as collateral for the Masternode.
 * **A remote computer** to run the Masternode, this is usually a **VPS**.

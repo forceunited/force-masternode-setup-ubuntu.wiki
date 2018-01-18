@@ -263,7 +263,7 @@ Leave the cold wallet open for a while so it can send the command out to other n
 shortly after you should see rewards coming in. (How long till the first reward depends on
 network state).
 
-### ENJOY YOUR FORCE SUPERNODE! -------------------------------------------------------
+### ENJOY YOUR FORCE SUPERNODE! -------------------------------------------
 
 ***
 
@@ -335,12 +335,13 @@ command again from the _Supernodes > My Master Nodes_ window.
 
 - _**How to setup and connect a Vps (Vultr)**_: https://www.vultr.com/docs/connecting-to-yourserver-with-ssh-via-putty-on-windows
 
-— **FORCE Website**: https://forcecoin.io/
 
-— **FORCE BitcoinTalk Ann**: https://bitcointalk.org/index.php?topic=2359378
+- **FORCE Website**: https://forcecoin.io/
 
-— **Follow FORCE on Twitter**: https://twitter.com/forcecoinunited?s=09
+- **FORCE BitcoinTalk Ann**: https://bitcointalk.org/index.php?topic=2359378
 
-— **Join FORCE on Discord**: http://chat.forcecoin.io
+- **Follow FORCE on Twitter**: https://twitter.com/forcecoinunited?s=09
 
-— **Join FORCE on Telegram**: https://t.me/joinchat/FvhUUw97jr-ZGTveulePjw
+- **Join FORCE on Discord**: http://chat.forcecoin.io
+
+- **Join FORCE on Telegram**: https://t.me/joinchat/FvhUUw97jr-ZGTveulePjw

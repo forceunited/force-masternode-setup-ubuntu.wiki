@@ -1,7 +1,6 @@
 # HOW TO SET UP A FORCE SUPERNODE (MASTERNODE)
 
 # Required
-
 * **500,000 FORCE** as collateral for the Masternode.
 * **A remote computer** to run the Masternode, this is usually a **VPS**.
 * **A secure computer** to run the cold wallet that holds collateral.

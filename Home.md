@@ -12,6 +12,7 @@
 # Stage1 - On your cold wallet
 ## 1) Generate the Masternode genkey
 * In the wallet upper menu go to _Help > Debug > Console_.
+
 ![](http://images2.imagebam.com/c8/dd/13/445c5b722493513.jpg)
 * With the console in here type and launch:
 
@@ -32,6 +33,7 @@ have its control directly through the wallet (create a new backup of **wallet.da
 * Send **500000 FOR** to the address generated in the previous step **_[MASTERNODE_ADDRESS]_**,
 that needs to be done in one transaction.
 (You don't need to consider transaction fees, just write the amount 500000 and send it).
+
 ![](http://images2.imagebam.com/91/c7/c6/6b1d45722493533.jpg)
 
 ### To use the collateral, one needs to get the transaction id/hash (txid) and the index of the output value (vin) in that transaction.
@@ -232,6 +234,7 @@ as remote server).
 ## 1) Add the masternode
 - Starting from the wallet lateral menu go to _Supernodes > My Master Nodes > Create_…
 A new window pops up asking you for node info.
+
 ![](http://images2.imagebam.com/eb/ee/f8/18ad84722493543.jpg)
 
 > Alias: a name for the node

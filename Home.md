@@ -1,1 +1,1 @@
-Welcome to the force-masternode-setup-ubuntu wiki!
+Welcome to the Force-Masternode-Setup wiki!

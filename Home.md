@@ -289,6 +289,13 @@ command again from the _Supernodes > My Master Nodes_ window.
 
 ## _Method2_Manual (+Manual compilation)
 - Remove old app (**adjust for old version**), make sure your vps is up-to-date as well.
+
+`rm -r ./force-3.6.0.0`
+
+`rm ./Forced`
+
+`sudo apt-get update -y && sudo apt-get dist-upgrade -y && sudo apt-get -y update`
+
 - Reboot (and **re-connect**).
 
 `sudo shutdown -r now`

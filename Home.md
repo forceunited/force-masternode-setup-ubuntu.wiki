@@ -139,24 +139,13 @@ unzip`
 
 - Get source (**adjust for last version**):
 
-`wget https://github.com/forceunited/force/releases/download/v3.7.0.0/
-force-3.7.0-0-ubuntu-16.04-d.tar.gz`
+`wget https://github.com/forceunited/force/releases/download/v3.7.0.0/force-3.7.0-0-ubuntu-16.04-d.tar.gz`
 
 `tar xvzf force-3.7.0-0-ubuntu-16.04-d.tar.gz`
 
 `rm force-3.7.0-0-ubuntu-16.04-d.tar.gz`
 
 `cd force-3.7.0-0-ubuntu-16.04-d/`
-
-- Build and copy the executable (the make command will take a while):
-
-`cd src`
-
-`make -f makefile.unix`
-
-`cp ./Forced ~/Forced`
-
-`cd ~/`
 
 - Setup the configuration:
 

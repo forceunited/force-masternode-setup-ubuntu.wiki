@@ -131,11 +131,7 @@ In case the script fails or you are using a dfiferent OS, a manual install might
 sudo apt-get dist-upgrade -y &&
 sudo apt-get install software-properties-common -y &&
 sudo add-apt-repository ppa:bitcoin/bitcoin -y &&
-sudo apt-get -y update &&
-sudo apt-get -y install build-essential libssl-dev libdb++-dev &&
-libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev &&
-libgmp-dev autoconf autogen automake libtool libgmp3-dev libssl-dev &&
-unzip`
+sudo apt-get -y update && sudo apt-get dist-upgrade -y && sudo apt-get install software-properties-common -y && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get -y update && sudo apt-get -y install build-essential libssl-dev libdb++-dev && sudo apt-get install libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev && sudo apt-get install libgmp-dev autoconf autogen automake libtool libgmp3-dev libssl-dev && sudo apt-get install unzip`
 
 - Get source (**adjust for last version**):
 

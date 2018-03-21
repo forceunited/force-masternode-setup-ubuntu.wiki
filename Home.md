@@ -330,12 +330,16 @@ command again from the _Supernodes > My Master Nodes_ window.
 
 -----------------------------------------------------
 
-- **FORCE Website**: https://forcecoin.io/
+- **FORCE Website**: https://www.forcenetwork.io/
 
 - **FORCE BitcoinTalk Ann**: https://bitcointalk.org/index.php?topic=2359378
 
-- **Follow FORCE on Twitter**: https://twitter.com/forcecoinunited?s=09
+- **Follow FORCE on Twitter**: https://twitter.com/forcenetworkio
+
+- **Follow FORCE on Reddit**: https://www.reddit.com/r/forcenetwork/
+
+- **Follow FORCE on Medium**: http://medium.com/@forcenet
 
 - **Join FORCE on Discord**: http://chat.forcecoin.io
 
-- **Join FORCE on Telegram**: https://t.me/joinchat/FvhUUw97jr-ZGTveulePjw
+- **Join FORCE on Telegram**: https://t.me/forcenetworkio
